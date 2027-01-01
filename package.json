@@ -1,13 +1,13 @@
 {
   "name": "@jhfls/slidev-theme-itc",
   "type": "module",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "A Slidev theme for JHFLS ITC",
   "author": "JHFLS ITC",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jhfls/slidev-theme-itc.git"
+    "url": "git+https://github.com/jhfls/slidev-theme-itc.git"
   },
   "publishConfig": {
     "access": "public",
@@ -42,17 +42,17 @@
     }
   },
   "dependencies": {
-    "@slidev/types": "^53.0.0",
+    "@slidev/types": "^54.0.0",
     "codemirror-theme-vars": "^0.1.2",
     "prism-theme-vars": "^0.2.5",
-    "vue": "^3.5.43"
+    "vue": "^3.5.49"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "^9.5.1",
-    "@slidev/cli": "^53.0.0",
-    "@typed-sigterm/eslint-config": "^1.7.1",
-    "eslint": "^10.11.0",
+    "@antfu/eslint-config": "^11.0.0",
+    "@slidev/cli": "^54.0.0",
+    "@typed-sigterm/eslint-config": "^1.8.2",
+    "eslint": "^10.17.0",
     "typescript": "^6.0.3",
-    "vite": "^8.3.1"
+    "vite": "^8.4.6"
   }
 }
